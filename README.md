@@ -20,8 +20,10 @@ The main purpose is to:
 The project specification defines support for multiple train records and describes the system as an automatic platform information controller. The supplied implementation currently handles **three train records** through separate train variables and input/output routines.
 
 ---
+## 2. Block diagram
 
-## 2. Features and Functionality
+
+## 3. Features and Functionality
 
 | Feature | Description | Implementation |
 |---|---|---|
@@ -49,7 +51,7 @@ The project specification defines support for multiple train records and describ
 
 ---
 
-## 3. Circuit Diagram
+## 4. Circuit Diagram
 
  ![Circuit Diagram](circuit.png)
 ### Main signal flow
@@ -75,7 +77,7 @@ LPC2148
 
 ---
 
-## 4. Flow Chart
+## 5. Flow Chart
 
 ```text
                          +----------------+
@@ -206,12 +208,12 @@ LPC2148
                        Return to Main
 ```
 
-## 5.LCD 
+## 6.LCD 
 
 ![LCD](LCD%20display.png)
 
 
-## 6. Hardware Details
+## 7. Hardware Details
 
 ### Hardware Components
 
@@ -305,7 +307,7 @@ The program enables VIC channel 14, assigns the interrupt service routine to vec
 
 ---
 
-## 7. LCD Display with Train Details
+## 8. LCD Display with Train Details
 
 The project uses a **16×2 LCD** to present the current time/date and train information.
 
