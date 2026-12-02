@@ -21,6 +21,7 @@ The project specification defines support for multiple train records and describ
 
 ---
 ## 2. Block diagram
+<img width="898" height="703" alt="block diagram" src="https://github.com/user-attachments/assets/ee753227-64bf-42cf-beb5-d7b772dc7c7d" />
 
 
 ## 3. Features and Functionality
